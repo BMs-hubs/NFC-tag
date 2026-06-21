@@ -1,0 +1,21 @@
+{
+  "redirects": [
+    {
+      "source": "/secretroute",
+      "has": [
+        {
+          "type": "query",
+          "key": "auth",
+          "value": "xyz987"
+        }
+      ],
+      "destination": "https://google.com",
+      "permanent": false
+    },
+    {
+      "source": "/:path*",
+      "destination": "https://google.com",
+      "permanent": false
+    }
+  ]
+}
